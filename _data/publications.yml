@@ -22,8 +22,8 @@ main:
     group: others
     authors: Yuhao Liu, Yiming Zhong, Hanqing Wang, Shaocheng Yan, Yuhang Zhang, Wenzhou Lyu, <strong>Ziyang Ding</strong>, Wei Zhang, Xue Zhao, Jin Pan, Yuexin Ma<sup title="Corresponding author">†</sup>, Xinge Zhu
     sort_date: "2026-09-29"
-    conference_short: arXiv 2026
-    conference: arXiv preprint arXiv:2609.37264, 2026.
+    conference_short: AAAI 2027
+    conference: AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.
     pdf: https://arxiv.org/pdf/2609.37264
     code: https://github.com/4DVLab/UniAfford
     page: https://4dvlab.github.io/UniAfford/
@@ -35,8 +35,8 @@ main:
     group: others
     authors: Linjian Meng<sup title="Equal contribution">*</sup>, Siyuan Gan<sup title="Equal contribution">*</sup>, YuHan Li, Xiran Wang, <strong>Ziyang Ding</strong>, Zitang Gou, Yiming Wu, Zhen Zhao<sup title="Corresponding author">†</sup>
     sort_date: "2026-09-28"
-    conference_short: arXiv 2026
-    conference: arXiv preprint arXiv:2609.34447, 2026.
+    conference_short: AAAI 2027
+    conference: AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.
     pdf: https://arxiv.org/pdf/2609.34447
     image: ./assets/img/publications/on-policy-distillation.png
     image_position: 50% 65%
